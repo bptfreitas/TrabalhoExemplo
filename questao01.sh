@@ -1,3 +1,3 @@
 #!/bin/bash
 
-# Escrever a solucao aqui
+# Escrever os comandos da solucao aqui
